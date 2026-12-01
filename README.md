@@ -15,4 +15,4 @@ My name is Alfan Rosyadi (some call me as Alfan).
 
 ### Socials
 
-<p align="left"> <a href="http://www.instagram.com/alfan_rosyadi30" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a></p>
+<p align="left"> <a href="http://www.instagram.com/alfanrosyadi_" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a></p>
