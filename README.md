@@ -1,18 +1,21 @@
-### Hi there 👋
+# 👋 Hi, I'm Alfan Rosyadi
 
-My name is Alfan Rosyadi (some call me as Alfan).
+### 💻 IT Infrastructure | 🛠️ IT Support
 
-* 🌍  I'm based in Indonesia!
-* ✉️  You can contact me at [alfanrosyadi30@gmail.com](mailto:alfanrosyadi30@gmail.com)
+🌏 Based in Indonesia
 
-### Skills
+I work in IT Infrastructure and IT Support, helping keep technology running smoothly and assisting users with technical issues.
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-</p>
+### 🧰 What I Do
 
-### Socials
+- 🖥️ IT infrastructure operations
+- 🤝 IT support and end-user assistance
+- 🔧 Hardware and software troubleshooting
 
-<p align="left"> <a href="http://www.instagram.com/alfanrosyadi_" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a></p>
+### 📫 Contact
+
+- ✉️ Email: [alfanrosyadi30@gmail.com](mailto:alfanrosyadi30@gmail.com)
+
+### 🌐 Connect with me
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alfanrosyadi_/)
